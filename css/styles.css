@@ -5,20 +5,23 @@
 
 /* === CSS CUSTOM PROPERTIES === */
 :root {
-  --verde-scuro:  #1a3d1f;
-  --verde:        #2b5219;
-  --verde-medio:  #3d6b2e;
-  --oro:          #c8a45e;
-  --oro-chiaro:   #e8c988;
-  --oro-scuro:    #a07c38;
-  --rosso:        #8b1a1a;
-  --rosso-chiaro: #c0392b;
-  --crema:        #f7f2e8;
-  --avorio:       #faf6ed;
-  --grigio-scuro: #1c1c1c;
-  --grigio:       #5a5a5a;
+  /* Burgunderrot – Primärfarbe der aktuellen Website */
+  --verde-scuro:  #5a1020;
+  --verde:        #7b1929;
+  --verde-medio:  #9c2238;
+  /* Gedämpftes Oliv-Gold – Akzentfarbe der aktuellen Website */
+  --oro:          #b2a950;
+  --oro-chiaro:   #ccc56e;
+  --oro-scuro:    #928d38;
+  /* Beibehaltene Akzente */
+  --rosso:        #5a1020;
+  --rosso-chiaro: #7b1929;
+  --crema:        #f8f5f0;
+  --avorio:       #fdfbf8;
+  --grigio-scuro: #1a1a1a;
+  --grigio:       #555555;
   --grigio-medio: #8a8a8a;
-  --grigio-chiaro:#d4d0c8;
+  --grigio-chiaro:#ddd9d0;
   --bianco:       #ffffff;
 
   --font-title:   'Playfair Display', Georgia, serif;
@@ -94,7 +97,7 @@ address { font-style: normal; }
   font-weight: 600;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--oro-scuro);
+  color: var(--verde);
   margin-bottom: 1rem;
 }
 
@@ -105,7 +108,7 @@ address { font-style: normal; }
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 600;
   line-height: 1.2;
-  color: var(--verde-scuro);
+  color: var(--verde);
   margin-bottom: 1.25rem;
 }
 
@@ -133,6 +136,7 @@ address { font-style: normal; }
   background: linear-gradient(90deg, var(--verde), var(--oro), var(--verde));
   margin: 0 0 2.5rem;
   position: relative;
+  opacity: 0.85;
 }
 
 .ornament::before,
@@ -434,9 +438,9 @@ address { font-style: normal; }
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(26,61,31,0.82) 0%,
-    rgba(26,61,31,0.6) 50%,
-    rgba(139,26,26,0.4) 100%
+    rgba(90,16,32,0.88) 0%,
+    rgba(123,25,41,0.65) 50%,
+    rgba(90,16,32,0.55) 100%
   );
 }
 
@@ -650,7 +654,7 @@ address { font-style: normal; }
 .storia__lead {
   font-family: var(--font-elegant);
   font-size: 1.2rem;
-  color: var(--verde-scuro);
+  color: var(--verde);
   line-height: 1.8;
   margin-bottom: 1.25rem;
 }
@@ -721,8 +725,8 @@ address { font-style: normal; }
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(26,61,31,0.95) 0%,
-    rgba(26,61,31,0.92) 100%
+    rgba(90,16,32,0.96) 0%,
+    rgba(70,10,22,0.97) 100%
   );
 }
 
@@ -973,7 +977,7 @@ address { font-style: normal; }
   bottom: 0;
   left: 0;
   right: 0;
-  background: linear-gradient(to top, rgba(26,61,31,0.7) 0%, transparent 100%);
+  background: linear-gradient(to top, rgba(90,16,32,0.75) 0%, transparent 100%);
   padding: 2rem 1.25rem 1rem;
   display: flex;
   align-items: flex-end;
@@ -1152,8 +1156,8 @@ address { font-style: normal; }
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(139,26,26,0.88) 0%,
-    rgba(26,61,31,0.75) 100%
+    rgba(90,16,32,0.92) 0%,
+    rgba(123,25,41,0.80) 100%
   );
 }
 
@@ -1232,7 +1236,7 @@ blockquote cite {
   left: 0;
   right: 0;
   padding: 1.5rem 1rem 1rem;
-  background: linear-gradient(to top, rgba(26,61,31,0.8) 0%, transparent 100%);
+  background: linear-gradient(to top, rgba(90,16,32,0.85) 0%, transparent 100%);
   color: var(--bianco);
   font-family: var(--font-script);
   font-size: 1.1rem;
